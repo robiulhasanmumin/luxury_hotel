@@ -1,29 +1,25 @@
 # Create GitHub repo: luxury_hotel
 
-Use one of the methods below. Run commands in **PowerShell** or **Command Prompt** (not Git Bash if you see errors).
+Your project already has **9 part-by-part commits** on branch `main`. Create the repo on GitHub, then push.
 
 ---
 
-## Part-by-part commits (recommended)
+## Push (commits are ready)
 
-To push with **9 separate commits** (setup, app, components, each page, assets, docs):
+1. **Create the repo on GitHub**
+   - Open: [https://github.com/new](https://github.com/new)
+   - Repository name: **luxury_hotel**
+   - Public → **Create repository** (do not add README, .gitignore, or license).
 
-1. Open **PowerShell** and go to the project folder:
+2. **Push from your project folder** (PowerShell or Command Prompt):
    ```powershell
    cd "c:\Users\ACER\OneDrive\Desktop\PH\Milestone_13\project\Luxury_hotel"
-   ```
-2. Run the script:
-   ```powershell
-   .\push-parts.ps1
-   ```
-3. Create the repo on GitHub: [github.com/new](https://github.com/new) → name: **luxury_hotel** → Create.
-4. Add remote and push (replace `YOUR_USERNAME`):
-   ```powershell
    git remote add origin https://github.com/YOUR_USERNAME/luxury_hotel.git
    git push -u origin main
    ```
+   Replace `YOUR_USERNAME` with your GitHub username.
 
-Commit list: (1) project setup, (2) app entry & styles, (3) Header/Footer/Button, (4) Home, (5) Booking, (6) About, (7) Contact, (8) logo, (9) docs.
+3. If GitHub asks for a password, use a **Personal Access Token** (Settings → Developer settings → Personal access tokens), not your account password.
 
 ---
 
